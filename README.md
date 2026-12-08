@@ -1,6 +1,8 @@
 # TargetFit - Precision Image Compression Engine
 
-TargetFit is a lightweight full-stack web application designed to compress images to an exact target file size (KB) using binary search optimization on image quality matrix attributes. Ideal for students and candidates who face difficulties during online form submissions and document uploads.
+**Live Demo:** [https://targetfit-compressor.vercel.app/](https://targetfit-compressor.vercel.app/)
+
+TargetFit is a lightweight full-stack web application designed by **Nawaz Akram** to compress images to an exact target file size (KB) using binary search optimization on image quality matrix attributes. Ideal for students and candidates during online form submissions (SSC, UPSC, Passport) and document uploads.
 
 ## Key Features
 - **Exact File Size Targeting:** Uses a binary search approach over PIL image quality settings.
@@ -13,6 +15,6 @@ TargetFit is a lightweight full-stack web application designed to compress image
 - **Deployment:** Render (Backend API), Vercel (Frontend)
 
 ## Author
-Engineered & Developed by **Nawaz Akram**.
-The platform is specially designed for the students who face difficuilties.
-Nawaz Akram
+Engineered & Developed by **Nawaz Akram** (MSc Data Science, VIT Vellore).
+- **GitHub:** [nawaz-crypto](https://github.com/nawaz-crypto)
+- **LinkedIn:** [Nawaz Akram](https://www.linkedin.com/in/nawaz-akram-4836432b1/)
